@@ -21,9 +21,6 @@ const questions = [
   { expr: "int arr[5] = {1,2,3}; arr[3]", correct: "0" },
   { expr: "int arr[5] = {1,2,3}; arr[4]", correct: "0" },
   { expr: "int arr[5] = {0}; arr[2]", correct: "0" },
-  { expr: "int arr[5] = {1,2,3,4,5}; *(arr + 2)", correct: "3" },
-  { expr: "int arr[5] = {1,2,3,4,5}; *(arr + 4)", correct: "5" },
-  { expr: "int arr[5] = {1,2,3,4,5}; *(arr + 0)", correct: "1" },
   { expr: "int arr[4] = {4,3,2,1}; arr[0] > arr[3]", correct: "true" },
   { expr: "int arr[4] = {4,3,2,1}; arr[1] < arr[2]", correct: "false" },
   { expr: "int arr[4] = {4,3,2,1}; arr[1] == 3", correct: "true" },
@@ -125,3 +122,4 @@ function endGame() {
 shuffle(questions); // перемішуємо — повторів нема
 showQuestion();
 startTimer();
+
